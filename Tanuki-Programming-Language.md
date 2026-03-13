@@ -1,0 +1,1 @@
+Tanuki is a programming language that is available in MCC, source files have the `.tnk` file extension.
